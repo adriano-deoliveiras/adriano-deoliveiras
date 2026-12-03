@@ -23,11 +23,6 @@ Tecnologia que estou aprendendo:
 •Painel de desempenho
 
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=adriano-deoliveiras&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF&icon_color=39FF14&locale=pt-br&include_all_commits=true" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adriano-deoliveiras&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF&locale=pt-br" />
-</p>
-
-<p align="center">
 <img width="70%" src="https://streak-stats.demolab.com/?user=adriano-deoliveiras&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=FFFFFF&dates=AAAAAA" />
 </p>
 
