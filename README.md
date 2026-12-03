@@ -16,9 +16,13 @@ Meu objetivo é evoluir constantemente, transformar conhecimento em projetos pr�
 
 Tecnologia que estou aprendendo:
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,github&theme=dark" height="48" />
+
+<img src="https://univali-lite.github.io/Portugol-Studio/assets/img/logo.png" height="48" width="48" style="background-color: #242938; padding: 7px; border-radius: 12px; vertical-align: middle;" />
+
+</div>
 
 •Painel de desempenho
 
